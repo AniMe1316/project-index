@@ -1,10 +1,29 @@
-# 项目源码索引
+# 项目索引
 
-阮彦溥，广州大学网络工程专业。四个项目的源码与设计表格按项目分别存放：
+阮彦溥 · 广州大学网络工程专业。以 C++ 系统程序与底层设计为主线，按技术方向收录可独立编译运行的源码与设计资料。
 
-- [banker-deadlock-simulator](https://github.com/AniMe1316/banker-deadlock-simulator)：银行家算法与死锁检测模拟器
-- [model-machine-microprogram](https://github.com/AniMe1316/model-machine-microprogram)：16 条指令模型机微指令表与指令编码表
-- [student-score-system](https://github.com/AniMe1316/student-score-system)：学生成绩管理系统
-- [student-registry-system](https://github.com/AniMe1316/student-registry-system)：学生学籍管理系统
+## 系统资源调度
 
-本仓库保留原有目录结构，供整体查阅。各项目的编译命令见对应仓库的 README。
+**[银行家算法与死锁检测模拟器](https://github.com/AniMe1316/banker-deadlock-simulator)**
+
+银行家算法与安全性检查、死锁检测与低优先级进程撤销恢复；统一输入校验解决越界与资源计数异常。
+
+## 微程序控制
+
+**[16 条指令模型机微程序设计](https://github.com/AniMe1316/model-machine-microprogram)**
+
+16 条指令编码方案、46 行 × 30 列微指令表与指令编码表，附两段检测程序的验证记录。
+
+## 算法与排序
+
+**[学生成绩管理系统](https://github.com/AniMe1316/student-score-system)**
+
+稳定插入排序、并列名次计算与成绩范围校验，面向控制台的完整交互流程。
+
+## 面向对象与数据持久化
+
+**[学生学籍管理系统](https://github.com/AniMe1316/student-registry-system)**
+
+类封装、逗号分隔文本存储、多维查询统计与带异常保护的加载逻辑。
+
+每个仓库均附独立 README、编译命令与设计说明，源码可直接编译运行。
